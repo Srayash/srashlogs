@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "2 cents on intern/placements."
 category: misc
 ---
 
