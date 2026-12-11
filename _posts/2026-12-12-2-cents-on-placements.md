@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "2 cents on intern/placements"
-category: advice
+category: misc
 ---
 
 ## software engineering
