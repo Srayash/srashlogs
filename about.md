@@ -1,8 +1,7 @@
 ---
 layout: page
-title: About
+title: about
+description: status code 501 not implemented
 ---
 
-This is an example page!
-
-It's very similar to a `post` layout, with the only difference that the publish date is not shown!
+i will write about myself when i have something substantial to write about myself.
