@@ -2,7 +2,7 @@ title: srash logs # name of the site
 author: srayash singh # name of site's author
 email: connect.srayash@gmail.com # email of site's author
 url: https://srashlogs.github.io # root address of the site
-baseurl: "" # subpath of the site, e.g. "/blog" (leave it blank "" if you're site shouldn't use a subpath)
+baseurl: "/srashlogs" # subpath of the site, e.g. "/blog" (leave it blank "" if you're site shouldn't use a subpath)
 description: > # description of the site (multiple lines allowed)
   i write whenever i feel like.
 
